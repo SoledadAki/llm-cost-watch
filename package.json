@@ -1,0 +1,40 @@
+{
+  "name": "llm-cost-watch",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI & library to estimate CJK-aware token counts, context window fill, and API costs across major Chinese & global LLMs.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "llm-cost-watch": "./bin/llm-cost-watch.mjs"
+  },
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SoledadAki/llm-cost-watch.git"
+  },
+  "homepage": "https://iwantaito.top",
+  "keywords": [
+    "llm",
+    "tokens",
+    "cost",
+    "deepseek",
+    "ai",
+    "cli",
+    "cjk"
+  ]
+}
